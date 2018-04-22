@@ -4,7 +4,7 @@
 I believe that creating a basic Continuous Delivery Pipeline for DevOps for Defense meetup members will help them learn and adopt DevOps principles.  We will know we are successful when DevOps for Defense meetup members tell us they are able to use the pipeline in their work to help their teams experiment and transform their projects.
 
 ### Goals
-* Create a simple Hello World application that accepts a name and prints "Hello <NAME>!".
+* Create a simple Hello World application that accepts a name and prints "Hello NAME!".
 * Use Behavior Driven Design with Cucumber.
 * Create unit tests with JUnit.
 * Establish an instance of Jenkins as our CD pipeline that is triggered by commits to the GitHub master.
