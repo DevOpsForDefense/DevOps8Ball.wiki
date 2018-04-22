@@ -7,9 +7,9 @@ We will try to eat our own DevOps dog food as we create this project.  Honestly,
 We are constrained to using free project tracking solutions.  To start things off, we'll try to use the built-in GitHub tools.  We'll be doing a continuous flow Agile approach using a Kanban board to track our work.  We'll only use a simple 4 column board for now with columns titled To Do, Ready, In Progress, and Done.  We won't attempt Scrum, which is probably good because the GitHub tools really don't support Scrum and Sprint planning very well based on what I've seen so far.  Perhaps we'll do an experiment later that attempts to use Scrum.
 
 ## MVPs and Goals
-We will manage the definition of our Minimum Viable Products and associated goals as a living document.
-
 To plan work, we will try to employ a Lean Startup methodology.  We will define a hypothesis, create Minimum Viable Products to test the hypothesis, collect data from the MVP, and see if we learn something as we attempt to confirm or bust our hypothesis.
+We will manage the definition of our Minimum Viable Products and associated goals as a living document.
+[MVP Page](https://github.com/DevOpsForDefense/DevOps8Ball/wiki/MVPs)
 
 ## Continuous Delivery
 We will start with "trunk-based" development using GitHub as our Software Configuration Management (SCM) tool.  Initially, when we commit & push we should target MASTER.  Later we'll explore branching and pull requests.  We will start development using Java.  I choose Java because it is currently my most comfortable implementation language and because I really want to support diverse environments.  I will be using a Windows 10 laptop for development.  We'll setup one of 3 Raspberry Pis running Ubuntu MATE to host a Jenkins-based Continuous Delivery pipeline.  The 2nd Raspberry Pi will either be an extension of the pipeline (e.g. SonarQube or Slave build server) or an operations target...not sure what yet, maybe an Android target or maybe a container.  The 3rd Raspberry Pis will be our Ubuntu MATE target, perhaps with both a "native" and a web-based front end.  We will use Gradle as our build tool.  We will setup some open source automated quality assurance.  We will use JUnit for unit tests and Cucumber for automated acceptance tests (e.g. Behavior Driven Development).  Documentation will be produced using JavaDoc (or maybe Doxygen...we'll see).
