@@ -6,6 +6,9 @@ We will try to eat our own DevOps dog food as we create this project.  Honestly,
 ## Project Tracking
 We are constrained to using free project tracking solutions.  To start things off, we'll try to use the built-in GitHub tools.  We'll be doing a continuous flow Agile approach using a Kanban board to track our work.  We'll only use a simple 4 column board for now with columns titled To Do, Ready, In Progress, and Done.  We won't attempt Scrum, which is probably good because the GitHub tools really don't support Scrum and Sprint planning very well based on what I've seen so far.  Perhaps we'll do an experiment later that attempts to use Scrum.
 
+## MVPs and Goals
+We will manage the definition of our Minimum Viable Products and associated goals as a living document.
+
 To plan work, we will try to employ a Lean Startup methodology.  We will define a hypothesis, create Minimum Viable Products to test the hypothesis, collect data from the MVP, and see if we learn something as we attempt to confirm or bust our hypothesis.
 
 ## Continuous Delivery
