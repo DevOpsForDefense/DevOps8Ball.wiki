@@ -1,4 +1,3 @@
-# DevOps 8 Ball
 The DevOps 8 Ball is a small project put in place as an experiment to see if we can create a hands on demonstration for the DevOps for Defense meetup.  The idea is to create an app that allows the user to enter a question, "shake", and get a response back.  Responses will be randomly selected.  Each response is either one of the "standard" Magic 8 Ball responses or some quote or quip from an Agile or DevOps related publication or presentation.  If the response is from a DevOps resource, a link to the source should be provided.  In the end, it should serve as a fun front end for a recommended reading/watch list for the end user.
 
 # Dog Fooding
