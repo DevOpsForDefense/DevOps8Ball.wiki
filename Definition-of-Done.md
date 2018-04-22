@@ -1,7 +1,7 @@
 ## Code
 * Code is committed and pushed to MASTER.
 * Unit tests have been created and pass.
-* Acceptance tests pass.
+* Acceptance tests have been created and pass.
 * All classes and public methods have JavaDocs.
 * No new static analysis issues have been inserted.
 
